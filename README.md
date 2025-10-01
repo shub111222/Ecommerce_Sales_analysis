@@ -26,7 +26,7 @@ Advanced SQL	Window Functions (e.g., RANK(), ROW_NUMBER()) for customer segmenta
 Transformation	Date/Time Functions, String Manipulation, and conditional logic (CASE statements)
 Visualization	(Specify your tool, e.g., Power BI, Tableau, Excel) for final dashboard presentation
 
-✨ Key Findings & Insights (Recruiter Focus)
+✨ Key Findings & Insights.
 The SQL analysis delivered actionable insights grouped into four critical areas:
 
 1. Sales & Profitability
